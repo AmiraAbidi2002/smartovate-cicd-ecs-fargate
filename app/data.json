@@ -1,0 +1,36 @@
+{
+  "publications": [
+    {
+      "id": "1784899111536cac46a",
+      "type": "preavis_coupure",
+      "label": "Preavis de coupure eau/electricite",
+      "description": "eau",
+      "localisation": "tunis",
+      "dureePrevueMinutes": null,
+      "urgence": "normale",
+      "destinataires": [
+        "steg",
+        "sonede"
+      ],
+      "statut": "resolu",
+      "dateCreation": "2026-07-24T13:18:31.536Z"
+    },
+    {
+      "id": "178490433515873efa1",
+      "type": "urgence_medicale",
+      "label": "Urgence medicale (respirateur/dialyse)",
+      "description": "dialyse",
+      "localisation": "ariana",
+      "dureePrevueMinutes": null,
+      "urgence": "critique",
+      "destinataires": [
+        "steg",
+        "samu",
+        "hopital",
+        "croissant_rouge"
+      ],
+      "statut": "en_attente",
+      "dateCreation": "2026-07-24T14:45:35.158Z"
+    }
+  ]
+}

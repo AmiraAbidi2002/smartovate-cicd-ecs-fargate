@@ -1,0 +1,13 @@
+# Terraform
+infra/.terraform/
+infra/terraform.tfstate
+infra/terraform.tfstate.backup
+infra/.terraform.lock.hcl
+infra/*.tfvars
+
+# Node.js
+app/node_modules/
+
+# Divers
+.DS_Store
+*.log

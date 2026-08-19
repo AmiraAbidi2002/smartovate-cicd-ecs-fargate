@@ -1,0 +1,11 @@
+{
+  "name": "rassed-app",
+  "version": "1.0.0",
+  "description": "Plateforme de signalement et coordination des coupures eau/electricite en Tunisie",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "license": "ISC"
+}

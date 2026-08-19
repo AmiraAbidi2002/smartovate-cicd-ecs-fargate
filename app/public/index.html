@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rassed - Signalement coupures eau/electricite</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="entete">
+    <h1>Rassed</h1>
+    <p>Signalement et coordination des coupures d'eau et d'electricite</p>
+  </header>
+
+  <main class="conteneur">
+    <section class="carte">
+      <h2>Nouvelle publication</h2>
+      <form id="formulaire-publication">
+        <label for="type">Type de signalement</label>
+        <select id="type" name="type" required></select>
+
+        <label for="localisation">Localisation</label>
+        <input type="text" id="localisation" name="localisation" placeholder="Ex: Tunis, Ariana, quartier...">
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description" placeholder="Decrivez la situation" required></textarea>
+
+        <label for="dureePrevueMinutes">Duree prevue avant retablissement (minutes) - optionnel</label>
+        <input type="number" id="dureePrevueMinutes" name="dureePrevueMinutes" min="1" placeholder="Ex: 30">
+
+        <button type="submit">Publier</button>
+      </form>
+      <p id="message-confirmation" class="message-confirmation"></p>
+    </section>
+
+    <section class="carte">
+      <h2>Fil des publications</h2>
+      <div class="filtres">
+        <select id="filtre-type">
+          <option value="">Tous les types</option>
+        </select>
+        <select id="filtre-statut">
+          <option value="">Tous les statuts</option>
+          <option value="en_attente">En attente</option>
+          <option value="pris_en_charge">Pris en charge</option>
+          <option value="resolu">Resolu</option>
+        </select>
+        <button id="bouton-actualiser">Actualiser</button>
+      </div>
+      <div id="liste-publications" class="liste-publications"></div>
+    </section>
+
+    <section class="carte">
+      <h2>Organisations enregistrees</h2>
+      <div id="liste-organisations" class="liste-organisations"></div>
+    </section>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>

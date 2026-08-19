@@ -1,0 +1,152 @@
+:root {
+  --rouge: #c0392b;
+  --bleu: #1f4e79;
+  --vert: #27ae60;
+  --orange: #e67e22;
+  --gris-clair: #f4f6f7;
+  --gris-bordure: #d5dbdb;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--gris-clair);
+  color: #2c3e50;
+}
+
+.entete {
+  background: var(--bleu);
+  color: white;
+  padding: 24px;
+  text-align: center;
+}
+
+.entete h1 { margin: 0; font-size: 28px; }
+.entete p { margin: 4px 0 0; opacity: 0.9; }
+
+.conteneur {
+  max-width: 760px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.carte {
+  background: white;
+  border: 1px solid var(--gris-bordure);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.carte h2 { margin-top: 0; font-size: 18px; color: var(--bleu); }
+
+label { display: block; margin-top: 12px; font-weight: 600; font-size: 14px; }
+
+select, input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid var(--gris-bordure);
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+textarea { min-height: 70px; resize: vertical; }
+
+button {
+  margin-top: 16px;
+  background: var(--bleu);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover { opacity: 0.9; }
+
+.message-confirmation {
+  margin-top: 10px;
+  font-weight: 600;
+  color: var(--vert);
+}
+
+.filtres {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.filtres select { width: auto; flex: 1; margin-top: 0; }
+.filtres button { margin-top: 0; }
+
+.publication {
+  border: 1px solid var(--gris-bordure);
+  border-left: 5px solid var(--bleu);
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.publication.urgence-critique { border-left-color: var(--rouge); }
+.publication.urgence-haute { border-left-color: var(--orange); }
+.publication.urgence-normale { border-left-color: var(--vert); }
+
+.publication-entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.publication-titre { font-weight: 700; }
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+}
+
+.badge.en_attente { background: #7f8c8d; }
+.badge.pris_en_charge { background: var(--orange); }
+.badge.resolu { background: var(--vert); }
+.badge.retard { background: var(--rouge); }
+
+.publication-meta {
+  font-size: 13px;
+  color: #566573;
+  margin-top: 6px;
+}
+
+.publication-destinataires {
+  font-size: 12px;
+  color: var(--bleu);
+  margin-top: 6px;
+}
+
+.actions-statut { margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
+.actions-statut button {
+  margin-top: 0;
+  font-size: 12px;
+  padding: 6px 10px;
+  background: white;
+  color: var(--bleu);
+  border: 1px solid var(--bleu);
+}
+
+.liste-organisations { display: flex; flex-wrap: wrap; gap: 8px; }
+.organisation-tag {
+  background: var(--gris-clair);
+  border: 1px solid var(--gris-bordure);
+  border-radius: 16px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
